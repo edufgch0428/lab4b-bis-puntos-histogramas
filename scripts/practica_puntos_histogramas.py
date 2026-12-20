@@ -187,7 +187,9 @@ def main():
     for ax, grupo, color in zip(axes, ['Laborable', 'Fin de semana'], ['#205080', '#8a6d1f']):
         datos = ventas.loc[ventas['tipo_dia'] == grupo, 'ventas']
         mediana = datos.median()
+        media = datos.mean()
         ax.hist(datos, bins = 20, range = limites, color = color, edgecolor = 'white')
+        ax.axvline(media, color = '#872116', linewidth = 1.2, label = f'Media: {media:,.0f} USD')
         ax.axvline(mediana, color = 'black', linewidth = 1.2, label = f'Mediana: {mediana:,.0f} USD', linestyle = '--')
         ax.set_title(f'{grupo} n = {len(datos)}')
         ax.set_xlabel("Ventas diarias (USD)")
