@@ -49,9 +49,6 @@ Observé que Samborondón presentó la mediana más alta, con $1 858,00, además
 
 Las ventas de los días laborables tienden a concentrarse en valores inferiores a las de los fines de semana. Esta diferencia se refleja en sus medianas de $1 573,50 y $2 470,50, respectivamente. Sin embargo, existen ventas que se alejan del comportamiento habitual de cada grupo, como los $320,00 registrados durante un fin de semana.
 
-
-**Reglas que debes aplicar:** un punto por observación · jitter reproducible · transparencia · tiendas ordenadas por mediana · título que diga qué se muestra · ejes con unidades.
-
 ## 4. Histogramas y elección de intervalos
 ### Histograma con 10 intervalos
 
