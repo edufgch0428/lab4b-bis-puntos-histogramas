@@ -81,7 +81,7 @@ Elegí 20 intervalos porque permiten observar mejor la distribución de las vent
 
 ![Histogramas por tipo de día](figuras/hist_por_tipo_dia.png)
 
-Ambas gráficas adoptan una forma casi simétrica pero hay un pequeño detalle, por un diferencia tan corta en las mismas. Para la gráfica de los días Laborables, la media es mayor a la mediana, por lo tanto contiene una forma sesgada a la derecha. Por otra parte, la gráfica de los días de Fin de Semana consta con una mediana mayor a la media, por lo que tiene una forma sesgada hacia la izquierda. A su vez, la forma bimodal que presenta el histograma general es una propiedad de los días ya que mezclamos todos los registros en un solo histograma donde no se tiene detalles tan claros como al separarlos en dos tal y como en este apartado. 
+Observé que ambas gráficas presentaron una concentración principal de ventas, aunque también existieron valores extremos. En los días laborables, la media con $1 583,09 fue mayor que la mediana con $1 573,50 mostrando un ligero sesgo hacia la derecha. Por otra parte, en los fines de semana, la mediana $2 470,50 fue mayor que la media $2 438,82, lo que sugirió un sesgo hacia la izquierda. Finalmente, identifiqué que la forma bimodal del histograma general se debió principalmente a la mezcla de ambos grupos, ya que al separarlos pude observar con mayor claridad sus diferentes concentraciones de ventas.
 
 ## 6. Días atípicos
 

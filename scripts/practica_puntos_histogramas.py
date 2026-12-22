@@ -47,7 +47,7 @@ def main():
     print(ventas.dtypes)
     print(ventas.head(5))
     print("=======================================================================")
-
+    print(ventas.isna().sum())
     # ------------------------------------------------------------------
     # TODO 2: tablas resumen por tienda y por tipo_dia
     #         Columnas: count, mean, median, std, min, max.

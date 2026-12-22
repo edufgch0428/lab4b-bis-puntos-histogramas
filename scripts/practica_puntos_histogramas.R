@@ -38,6 +38,7 @@ ventas <- read.csv("data/ventas_express.csv")
 print(dim(ventas))
 str(ventas)
 print(head(ventas, 5))
+print(colSums(is.na(ventas)))
 cat("=======================================================================\n")
 
 # ---------------------------------------------------------------------------
